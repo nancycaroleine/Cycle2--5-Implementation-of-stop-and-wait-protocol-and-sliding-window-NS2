@@ -1,5 +1,8 @@
 # Cycle2- 5 -Implementation of stop and wait protocol -NS2-
 ## IMPLEMENTATION OF STOP AND WAIT PROTOCOL
+**Name : Nancy Caroleine P R**
+
+**Reg No : 212223060181**
 # AIM:
  To implement Stop and Wait protocol using NS2 program.
 
